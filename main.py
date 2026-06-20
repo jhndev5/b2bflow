@@ -37,7 +37,7 @@ def get_supabase_client() -> Client:
 
 
 def fetch_contacts(client: Client, limit: int = MAX_CONTATOS) -> List[Dict]:
-    """Busca até o limit de contatos (nome, telefone) na tabela configurada."""
+    """Busca ate o limit de contatos (nome, telefone) na tabela configurada."""
     logger.info("Buscando ate %s contato(s) na tabela '%s'...", limit, SUPABASE_TABLE)
     response = (
         client.table(SUPABASE_TABLE)
@@ -112,13 +112,13 @@ def main() -> None:
             falha += 1
             continue
 
-        mensagem = f"Olá, {nome} tudo bem com voce?"
+        mensagem = f"Olá, {nome} tudo bem com você?"
         if send_whatsapp_message(telefone, mensagem):
             sucesso += 1
         else:
             falha += 1
 
-    logger.info("Concluído. Sucesso: %s | Falhas: %s", sucesso, falha)
+    logger.info("Concluido. Sucesso: %s | Falhas: %s", sucesso, falha)
 
 
 if __name__ == "__main__":
