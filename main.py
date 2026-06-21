@@ -22,7 +22,7 @@ SUPABASE_TABLE = os.getenv("SUPABASE_TABLE", "pessoas")
 
 ZAPI_INSTANCE_ID = os.getenv("ZAPI_INSTANCE_ID")
 ZAPI_TOKEN = os.getenv("ZAPI_TOKEN")
-ZAPI_CLIENT_TOKEN = os.getenv("ZAPI_CLIENT_TOKEN")  # opcional (Client-Token de segurança)
+ZAPI_CLIENT_TOKEN = os.getenv("ZAPI_CLIENT_TOKEN")
 
 MAX_CONTATOS = 3
 
